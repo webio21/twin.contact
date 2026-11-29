@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="概念研究論文：提出由使用者治理的個人智慧架構、Primary 與 Scenario Twin、多 Twin Fusion，以及目的限定的智慧交付方式。">
+<meta name="description" content="概念研究論文：提出結合主動訪談、可攜 AI 身分、A.R.T. 應用分工、執行時 Fusion 與版本化 JSON 可攜性的使用者治理個人智慧架構。">
 <meta name="author" content="Contact Team">
-<meta name="generator" content="Contact Twin research paper, version 1.5">
+<meta name="generator" content="Contact Twin research paper, version 1.6">
 <title>Contact Twin 架構：跨情境個人智慧的治理式模型</title>
 <style>
 :root{
@@ -92,7 +92,7 @@ tr:nth-child(even) td{background:#f8fafb}
 @media(max-width:600px){.topbar-inner{padding:10px 16px}.layout{padding:0 10px}.cover{padding:38px 24px}.cover-grid{grid-template-columns:1fr}.cover-foot{margin-top:30px}.docbody{padding:28px 20px 42px}.grid2,.two-col,.arch{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.flow .node:after{display:none}section h2{font-size:23px}}
 @media print{body{background:#fff}.topbar,.toc{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}.paper{box-shadow:none;border:0;border-radius:0}.cover{min-height:245mm;break-after:page;padding:48mm 22mm 20mm}.docbody{padding:15mm 20mm}.abstract,.card,.dimension,.diagram,.callout{break-inside:avoid}section{break-inside:auto}a{color:inherit;text-decoration:none}.footer{break-inside:avoid}}
 
-/* Version 1.5 publication refinements */
+/* Publication refinements */
 .meta-line{font-size:11px;color:#aebcc5;letter-spacing:.05em}
 .abstract{margin-bottom:30px}
 .section-intro{font-size:15px;color:#42545f}
@@ -184,9 +184,9 @@ tr:nth-child(even) td{background:#fafbfb}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="topbar-inner"><div class="brand">CONTACT <span>RESEARCH</span></div><div class="topmeta">概念研究論文 · Version 1.5 · 2026 年 11 月 15 日</div></div></header>
+<header class="topbar"><div class="topbar-inner"><div class="brand">CONTACT <span>RESEARCH</span></div><div class="topmeta">概念研究論文 · Version 1.6 · 2026 年 11 月 15 日</div></div></header>
 <div class="layout">
-<aside class="toc" aria-label="Table of contents"><div class="toc-title">目錄</div><nav><a href="#abstract">摘要</a><a href="#thesis">核心命題</a><a href="#intro">引言</a><a href="#gap">相關研究</a><a href="#definition">概念模型</a><a href="#twins">Twin 結構</a><a href="#learning">學習架構</a><a href="#lifecycle">智慧生命週期</a><a href="#system">參考架構</a><a href="#products">應用邊界</a><a href="#governance">治理與信任</a><a href="#evaluation">評估框架</a><a href="#hypotheses">研究命題</a><a href="#roadmap">研究議程</a><a href="#limits">限制</a><a href="#conclusion">結論</a><a href="#references">參考文獻</a></nav></aside>
+<aside class="toc" aria-label="Table of contents"><div class="toc-title">目錄</div><nav><a href="#abstract">摘要</a><a href="#thesis">核心命題</a><a href="#intro">引言</a><a href="#gap">相關研究</a><a href="#definition">概念模型</a><a href="#twins">Twin 結構</a><a href="#learning">學習架構</a><a href="#lifecycle">智慧生命週期</a><a href="#system">參考架構</a><a href="#products">A.R.T. 架構</a><a href="#governance">治理與信任</a><a href="#evaluation">評估框架</a><a href="#hypotheses">研究命題</a><a href="#roadmap">研究議程</a><a href="#limits">限制</a><a href="#conclusion">結論</a><a href="#references">參考文獻</a></nav></aside>
 <main><article class="paper">
 <header class="cover">
 <div class="kicker">Contact Research · 概念架構研究論文</div>
@@ -197,48 +197,54 @@ tr:nth-child(even) td{background:#fafbfb}
 <div class="cover-grid">
 <div class="cover-item"><strong>AUTHOR／作者</strong>Contact Team，Contact Inc.</div>
 <div class="cover-item"><strong>RESEARCH TYPE／研究類型</strong>概念研究／架構論文</div>
-<div class="cover-item"><strong>VERSION／版本</strong>1.5 · 2026 年 11 月 15 日</div>
+<div class="cover-item"><strong>VERSION／版本</strong>1.6 · 2026 年 11 月 15 日</div>
 </div>
 <div class="cover-foot"><span>個人智慧 · 長期學習 · 使用者自主性</span><span>Contact Twin / Contact Inc.</span></div>
 </header>
 <div class="docbody">
 <section class="abstract" id="abstract">
 <div class="label">Abstract</div><h2>摘要</h2>
-<p>生成式人工智慧正逐步進入長期協作、知識工作與任務執行流程，但現有個人化系統仍常以短期對話、平台內使用者設定或分散的記憶紀錄為基礎。真正困難的問題不只是保存更多個人資料，而是如何從異質、帶有不同來源且隨時間改變的資訊中，建立一份可檢查、可更正、可專化並能在適當授權下供不同應用使用的個人理解。</p>
-<p>本文提出 Contact Twin Personal Intelligence Framework，作為一套由使用者治理的個人智慧概念模型與參考架構。本文以四個相互關聯的基礎領域組織個人智慧：<em>Knowledge &amp; Experience</em>、<em>Thinking &amp; Judgment</em>、<em>Values &amp; Goals</em>，以及 <em>Personality &amp; Preferences</em>；並區分一個人的全域 <em>Primary Twin</em> 與特定場景的 <em>Scenario Twin</em>。此外，本文提出 <em>Fusion</em>，用於在指定任務中組合多個 Twin 各自授權的智慧，而不建立融合後的永久權威記憶副本；以及 <em>Purpose-Bound Intelligence Projection (PBIP)</em>，用來控制哪些智慧項目可依目的、參與者、範圍、時間與有效授權交付給 Fusion 或其他下游應用。</p>
-<p>本文並以「智慧映照」（<em>personal-intelligence mirroring</em>）作為核心設計原則，指持續建立與維護一份外部、可修正且以證據為基礎的個人智慧表徵，並使其受到情境範圍與使用者治理的約束。</p>
-<p>本文的主要貢獻是整合個人智慧語義模型、全域與場景專化結構、多 Twin 任務組合方式，以及受治理的智慧交付契約。本文不主張四個領域是人類心理的終極分類，也不將 Twin 定義為意識或完整人格的複製。本文屬概念與架構研究；各項設計命題尚未獲得實證確認，仍須透過實作、安全測試、縱向使用者研究與對照實驗評估。</p>
-<div class="keywords"><strong>關鍵字：</strong>個人智慧、智慧映照、個人記憶、使用者建模、Primary Twin、Scenario Twin、Twin Fusion、目的限定智慧投影、情境治理、人機互動、AI Agent</div>
+<p>生成式人工智慧正從單次任務處理逐步走向長期協作與工作委派。要實現持續而深入的個人化，系統需要的不只是對話紀錄、任務型 Agent 或靜態偏好設定，還需要逐步理解它所服務的人：這個人知道什麼、如何思考、為何作出某項選擇，以及依據哪些價值判斷結果。系統亦須區分使用者明確陳述、外部觀察與模型推論，並保留各項資訊的來源、情境及使用權限。</p>
+<p>本文提出 Contact Twin Personal Intelligence Framework，作為一套由使用者治理的個人智慧概念模型與參考架構。本文以四個相互關聯的領域組織個人智慧：<em>Knowledge &amp; Experience</em>、<em>Thinking &amp; Judgment</em>、<em>Values &amp; Goals</em>，以及 <em>Personality &amp; Preferences</em>；並區分全域 <em>Primary Twin</em> 與特定情境的 <em>Scenario Twin</em>。Twin 同時被定位為可攜、受治理的 AI 身分層，使不同應用能在授權範圍內理解同一位使用者。其學習架構結合明確輸入、授權資料、使用者反饋，以及主動且具情境脈絡的訪談，以理解行為背後的思考理由與意圖，並保留使用者更正的權利。</p>
+<p>本文將 <em>Fusion</em> 定義為多個 Twin 在指定任務執行時，依各自授權所形成的組合視圖；它不建立永久融合身份，也不形成需要使用者獨立管理的 Fusion 層。<em>Purpose-Bound Intelligence Projection (PBIP)</em> 負責治理智慧交付。Twin 本身則透過歷史版本、可復原快照，以及結構化 JSON 匯入與匯出，維持長期資料延續性與可攜性，避免匯出檔案成為新的權威記憶來源。</p>
+<p>在應用層，本文提出 <em>A.R.T.</em>——<em>Answer、Run、Twin</em>——作為互補的責任分工。Twin 培養長期個人理解；Answer 負責分析、證據查核與綜合判斷，必要時可進一步尋求真人專家審查；Run 則根據已授權的個人脈絡推理可能需要持續處理的任務，先交由使用者確認，再依核准範圍執行。整個架構以人作為 AI 的根本評判參照：人的價值、目標與判斷決定服務應追求的方向，但人不能被簡化為機器學習中的單一 reward function。</p>
+<p>本文的貢獻是提出一組有待驗證的架構命題，涵蓋個人智慧建模、主動訪談、AI 身分、應用協作、非破壞式 Fusion 與受治理的可攜性。四個領域並非人類心理的終極分類，Twin 也不代表意識或完整人格的複製。本文屬概念與架構研究，尚未提供實證結果；各項命題仍須透過系統實作、安全測試、縱向使用者研究與對照實驗評估。</p>
+<div class="keywords"><strong>關鍵字：</strong>個人智慧、智慧映照、主動訪談、AI 身分、Primary Twin、Scenario Twin、A.R.T. 架構、Answer、Run、Twin、執行時 Fusion、目的限定智慧投影、JSON 可攜性、人類自主性、AI Agent</div>
 </section>
 <div class="notice"><strong>研究定位與限制：</strong>本文提出一套待評估的概念模型與參考架構，不是已完成的產品效果研究、系統性文獻回顧或經標準化的技術規格。文中 PBIP 為本文提出的架構與操作契約名稱，不表示它已成為通用標準或經驗證的新型安全協議。</div>
 <section id="thesis">
 <h2>核心命題</h2>
-<div class="callout"><div class="big">個人智慧必須能隨時間形成與修正，也必須能依場景專化、依任務組合，並在使用者授權下有限度地交付。</div><p>Contact Twin 的目標不是累積最多個人資料，而是建立一份來源可追溯、時間有效性清楚、適用範圍可辨識，且能由使用者檢視、修正與控制的個人理解模型。</p></div>
+<div class="callout"><div class="big">個人智慧系統必須長期理解它所服務的人，協助實現這個人的目標，並始終接受這個人的價值與判斷。</div><p>人始終是 AI 的根本評判參照：由人的經驗、價值、目標與判斷決定什麼值得追求、哪些取捨可以接受，以及 AI 的回應或行動是否恰當。個人智慧因此必須持續可檢視、可修正、具備情境意識，並由其所代表的人治理。</p></div>
 <p>本文以三個概念層次作為分析起點：</p><div class="formula">Personal Data ≠ Personal Memory ≠ Personal Intelligence</div>
+<p>Twin 同時構成一個人的 <em>AI 身分層</em>：一份可攜、受治理的個人智慧表徵，讓獲授權的不同應用能在各自任務中理解同一位使用者。此處所稱的 AI 身分，是供 AI 互動使用的功能性身分脈絡，不等同於法定身分憑證、民事身分證明或具有獨立人格的數位個體。</p>
 <p>這是一組用於架構設計的概念區分，而不是互斥的法律分類。<strong>Personal Data</strong> 指使用者提供、產生或授權處理的資料；<strong>Personal Memory</strong> 指從資料中整理、保留且可追溯的記憶項目；<strong>Personal Intelligence</strong> 指透過記憶之間的關係、證據、時間與情境，形成可供特定任務使用的個人理解。記憶與智慧本身仍可能構成個人資料，並應接受適用的法律與資料治理要求。</p>
 </section>
 <section id="intro">
 <h2>引言：從跨工具記憶到可治理的個人智慧</h2>
-<p class="lead">當 AI 從單次問答走向長期協作，系統需要的不只是更大的上下文視窗，而是對個人知識、經驗、判斷、目標與偏好形成持續但可修正的理解。</p>
+<p class="lead">當 AI 從單次問答走向長期協作，系統需要持續且可修正地理解它所服務的人：這個人知道什麼、如何思考、重視什麼，以及希望如何與 AI 合作。</p>
 <p>使用者的資料與活動分散於文件、郵件、訊息、日曆、專案、工作流程及不同 AI 服務。單一平台通常只掌握局部背景；而單純匯集所有資料，又可能造成過度蒐集、錯誤歸因、資訊過時及跨場景洩漏。個人化因此同時是一個建模問題與治理問題：系統必須知道哪些內容可能代表使用者、這些內容在何時與何種情境下成立，以及誰能為何種目的使用它們。</p>
-<p>自傳式記憶、使用者建模、個人資訊系統與近期 LLM Agent 記憶研究，分別探討記憶建構、個人模型、反思流程及長期互動中的資訊保留 [1–8]。然而，對一套面向真實個人的長期智慧架構而言，還需要明確處理全域與場景的關係、多個獨立 Twin 的任務協作，以及智慧從個人模型向下游應用交付時的權限邊界。</p>
+<p>自傳式記憶、使用者建模、個人資訊系統與 LLM Agent 記憶研究，分別探討記憶建構、個人模型、反思流程及長期互動中的資訊保留 [1–8]。然而，以任務為中心的 Agent 可能仍缺乏對請求背後那個人的持續理解：行為紀錄可以顯示發生了什麼，卻未必能說明當事人為何重視某個結果、接受哪種取捨，或相同判斷是否適用於另一種情境。因此，長期智慧架構除了保留個人脈絡，也需要主動取得被動觀察難以可靠確認的思考理由與意圖。</p>
+<p>Contact Twin 因此提出選擇性、具情境脈絡的主動訪談：系統從已授權的資訊中辨識值得釐清的缺口或模式，再以適當時機及間接、案例式問題理解使用者。同時，Twin 被定位為跨應用的 AI 身分層，向不同職責的服務提供經授權的個人脈絡。A.R.T. 架構由 Twin 提供長期理解，並連結負責分析與驗證的 Answer，以及負責任務推理與執行的 Run。</p>
 <h3>1.1 研究問題</h3>
 <ol>
-<li>如何把異質、零散且隨時間變化的個人資料，整理成具來源、時間、範圍與可更正能力的個人智慧模型？</li>
-<li>如何以穩定且可理解的語義架構，表示個人的知識與經驗、思維與判斷、價值觀與目標、性格與偏好？</li>
-<li>如何在維持全域一致性的同時，建立不互相污染的場景專化 Twin？</li>
-<li>如何讓多個獨立 Twin 在特定任務中組合必要智慧，而不合併其永久身份或建立重複的權威記憶？</li>
-<li>如何以可檢查、可限制及可撤銷的方式，把個人智慧交付給 Fusion 與其他下游應用？</li>
-<li>如何衡量這套架構對任務效益、使用者自主性與隱私風險的整體影響？</li>
+<li>如何將異質、零散且隨時間變化的個人資料，整理成具來源、時間、範圍、版本歷史及可更正能力的個人智慧模型？</li>
+<li>如何以穩定的語義架構表示個人的知識與經驗、思維與判斷、價值觀與目標、性格與偏好？</li>
+<li>如何透過主動且具情境脈絡的訪談取得隱性思考理由與意圖，同時避免過度打擾或將模型推論當成事實？</li>
+<li>如何讓 Primary Twin 維持一致的個人智慧身分，並讓 Scenario Twin 在專化知識時避免跨場景污染？</li>
+<li>如何讓多個獨立 Twin 在任務中提供經授權的智慧，而不合併永久身份或建立重複的權威記憶？</li>
+<li>如何讓 Twin 身分在 Answer、Run 與其他應用之間可攜，同時保留來源、同意與使用者控制？</li>
+<li>如何共同評估架構的任務效益、使用者自主性、隱私風險與執行安全？</li>
 </ol>
 <h3>1.2 本文的架構貢獻</h3>
 <ol>
-<li>區分個人資料、個人記憶與個人智慧在系統建模上的不同角色。</li>
-<li>提出四個相互關聯的個人智慧基礎領域，以及兩個橫向情境資訊層。</li>
-<li>提出以單一 Primary Twin 為全域基礎、以 Scenario Twin 作為範圍化專化的結構。</li>
-<li>提出 Fusion 作為多個 Twin 在指定任務中的授權組合視圖，而非新的永久智慧擁有者。</li>
-<li>提出 PBIP 作為個人智慧交付至 Fusion 或下游應用的目的限定操作契約。</li>
-<li>提出來源、證據、時間、範圍、同意、撤權與下游責任等治理要求，以及待驗證的評估命題。</li>
+<li>區分個人資料、個人記憶與個人智慧在系統建模上的角色。</li>
+<li>提出四個個人智慧語義領域，以及身份、關係、狀態與情境等橫向資訊。</li>
+<li>提出 Primary／Scenario 結構與可攜、由使用者治理的 AI 身分層。</li>
+<li>提出主動且以案例為基礎的訪談，用來理解單靠被動觀察難以確認的思考理由與意圖。</li>
+<li>提出 Twin 歷史版本、可復原快照，以及結構化 JSON 匯入／匯出。</li>
+<li>將 Fusion 定義為多個 Twin 的授權執行時組合，並以 PBIP 控制任務型智慧交付。</li>
+<li>提出 A.R.T. 作為個人理解、答案分析與經使用者核准之任務執行的責任分工。</li>
+<li>提出涵蓋來源、證據、時間、範圍、同意、撤權、使用者自主性與執行安全的治理要求及研究命題。</li>
 </ol>
 <h3>1.5 研究方法與範圍</h3>
 <p>本文採概念架構研究取徑，透過選定的相鄰研究建立問題脈絡，再依個人智慧長期形成、場景隔離、多方協作及跨應用交付等需求，提出概念定義、架構關係與可檢驗命題。本文不是系統性文獻回顧，也沒有宣稱已完成產品實作或使用者實驗。本文的主張應由概念清晰度、構件可操作性、治理完整性及後續實證結果共同評估。</p>
@@ -258,6 +264,7 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>Multi-Agent Systems 研究多個相對獨立的 Agent 如何協調、分工與共同解決問題 [9]。Twin Fusion 與這類研究相關，但處理的問題不完全相同：它不只是安排 Agent 如何協作，而是先決定每個 Twin 的哪一部分個人智慧可以在某項共同任務中被使用。Fusion 因此需要把參與者各自的授權與來源邊界保留在組合流程中，不能以「加入同一團隊」推定所有資料都可以互相共享。</p>
 <h3>2.6 Contextual Privacy、Access Control 與 Human-AI Interaction</h3>
 <p>Contextual Integrity 強調資訊流動是否合宜，必須放回具體情境與傳遞規範中理解 [10]。Attribute-Based Access Control（ABAC）則提供以主體、資源、操作與環境屬性判定授權的成熟方法 [11]。Human-AI Interaction 指引強調系統應讓使用者理解 AI 的能力、限制與錯誤，並能在互動過程中維持適當控制 [12]。Stanford Digital Economy Lab 於 2025 年 12 月 18 日發布的工作論文《Robust AI Personalization Controls: The Human Context Protocol》提出 HCP，將個人偏好視為可跨 AI 系統使用的可攜、由使用者治理的層，並討論互通性、範圍化存取與撤權 [13]。該團隊其後於 2026 年 3 月 16 日發布《The Future of Personal AI》研究報告，進一步討論可攜、持續的個人記憶，以及依角色、同意與目的選擇性分享 [14]。這些工作與本文在跨工具個人脈絡、使用者治理及受限分享等問題上有實質重疊，且 HCP 工作論文早於本文版本日期。因此，本文不主張首創可攜式個人記憶、跨應用脈絡交換、範圍化存取或目的選擇性分享。本文提出的整合方式——四個語義領域、Primary／Scenario 專化、多個獨立 Twin 的非破壞式 Fusion，以及 PBIP 任務交付契約——應被視為一組待比較與驗證的架構決策，並須與 HCP 等相鄰架構進行直接的功能、資料模型與治理比較。[13] 是 Stanford 刊載的工作論文紀錄，[14] 是機構研究報告；本文不將兩者標示為同儕審查期刊論文。</p>
+<p>在本文的定位中，Twin 是一個持續存在的個人智慧層，可為多個 Agent 與應用提供受治理的個人脈絡。它補足以任務能力為中心的 Agent 在長期使用者理解上的不足。這是一項關於長期 AI 系統可能發展方向的架構提案，並不表示所有 Agent 必然演化為 Twin，也不主張這套架構本身就等同於通用人工智慧。</p>
 <h3>2.7 相鄰研究與本文架構的問題分工</h3>
 <div class="table-wrap"><table><thead><tr><th>研究路線</th><th>主要關注</th><th>本文提出的架構問題</th></tr></thead><tbody>
 <tr><td>自傳式記憶 [1]</td><td>個人記憶、目標與自我知識的關係</td><td>將個人相關資訊組織為具來源、時間與情境標記的系統模型</td></tr>
@@ -285,6 +292,11 @@ tr:nth-child(even) td{background:#fafbfb}
 <h3>智慧映照：個人智慧的設計原則</h3>
 <p>本文所稱的「智慧映照」，是指持續建立與維護一份關於個人的外部智慧表徵。這份表徵以可追溯且經適當授權的證據為基礎，涵蓋個人在知識與經驗、思維與判斷、價值觀與目標，以及性格與偏好等方面的選定資訊與理解。表徵須保留來源、時間有效性、情境範圍與不確定性，並讓本人能夠檢視、更正、限制其使用及撤回相關授權。</p>
 <p>Twin 是一份關於個人的受治理模型。其準確程度受到可取得證據、資料品質及資訊取得情境的限制，無法完整呈現個人的全部經驗、意識或身份。智慧映照是建立與維護 Personal Intelligence 的設計原則；四個語義領域則提供組織這份表徵的基本結構。</p>
+<h3>人的根本判準與機器表徵的界線</h3>
+<p>本文採取以人為本的規範性前提：AI 可以擴展人的推理能力、提出選項並協助完成工作，但應由人決定哪些目標值得追求、哪些取捨可以接受，以及什麼結果才符合個人的需要。人的生活經驗、價值觀、目標、判斷與自主性，構成評估 AI 協助是否恰當的持續參照。此處若以「靈魂」作哲學性的比喻，所指的是不可被完整外部化的第一人稱主體性；本文不把它視為可測量變數，也不主張 Twin 能夠複製它。</p>
+<p>在有限的比喻意義上，人的價值與反饋對 AI 行為具有類似評判函數的作用；但人不能被簡化為機器學習中的單一 reward function。人的優先事項可能同時存在多個面向，會隨情境改變，也可能彼此衝突。Twin 應保留這些變化與張力，交由使用者判斷，而非暗中將推論轉化為固定的最佳化目標。</p>
+<h3>Twin 作為可攜的 AI 身分層</h3>
+<p>本文所稱的 <em>AI 身分</em>，是指一份可攜且受治理的個人智慧表徵，涵蓋個人相關的知識、經驗、思考方式、價值、目標與互動偏好，並可在授權範圍內向不同 AI 應用提供脈絡。應用可依此調整回答的專業深度、術語、假設與說明方式。例如，具備特定領域研究經驗的人可能偏好專業術語與技術細節；非專業使用者則可能需要更容易理解的說明。這類調整應根據有根據且可由使用者更正的資訊與當前情境，而不能只依賴未經確認的職業標籤。AI 身分不等同於法定身分、獨立人格或完整的數位自我複製。</p>
 <div class="notice"><strong>分類界線：</strong>四個領域是為產品可理解性、工程一致性與研究操作化提出的架構性分類，不是經心理測量驗證的完整人格理論、認知科學分類或臨床工具。</div>
 <div class="dimension"><div class="dimension-head"><div><h3>Knowledge &amp; Experience</h3><div class="translation">知識與經驗 · What a person knows and has experienced</div></div><span class="tag">WHAT</span></div><p class="question">核心問題：個人知道什麼、具備什麼能力，以及經歷過什麼？</p><p>包含教育與專業背景、知識、技能、專長、工作與人生經歷、專案成果、成功與失敗，以及由實踐形成的教訓。系統必須區分「文件中出現的知識」與「使用者本人已掌握或確認具備的知識與能力」。</p></div>
 <div class="dimension"><div class="dimension-head"><div><h3>Thinking &amp; Judgment</h3><div class="translation">思維與判斷 · How a person reasons and decides</div></div><span class="tag">HOW</span></div><p class="question">核心問題：個人如何理解問題、推理、評估與作出判斷？</p><p>包含分析方式、推理策略、問題解決、決策框架、風險評估、取捨標準及自我反省。重要的不只是結論，也包括形成結論的理由、證據、假設與不確定性。一次選擇不足以證明穩定的思考模式；重複觀察應先成為待確認的候選理解。</p></div>
@@ -301,7 +313,7 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>此表示不要求每位使用者都填滿所有領域，也不假設每個領域都能被完整建模。資料可以稀疏、信心不同、互相矛盾或隨時間改變；模型必須保留這些狀態，而不是把不確定資訊強行壓縮成單一 persona。</p>
 </section>
 <section id="twins">
-<h2>Primary、Scenario 與 Fusion：全域、場景與多方任務組合</h2>
+<h2>Primary、Scenario 與 Fusion：個人身分、場景專化與任務組合</h2>
 <p>個人智慧的結構需要同時處理單一使用者的全域一致性、場景差異，以及多個獨立 Twin 的合作需求。本文將這三種責任分開，不把它們當成同一種「合併」操作。</p>
 <div class="diagram"><div class="diagram-title">Figure 1 · Three complementary structural roles</div>
 <svg aria-label="兩個各自受治理的 Twin 參與者先獨立通過 PBIP 授權判定，再將允許的投影組合為 Fusion" role="img" viewbox="0 0 900 440" width="100%">
@@ -318,30 +330,30 @@ tr:nth-child(even) td{background:#fafbfb}
 </svg>
 <p class="figure-caption">圖 1. A 與 B 為示意的獨立參與者 Twin；每位資料主體均須各自通過 PBIP 授權判定，Fusion 僅組合各方允許交付的部分。此模式可擴展至兩位以上參與者。</p></div>
 <h3>4.1 Primary Twin：每人一個全域個人智慧基礎</h3>
-<p>Primary Twin 是一個人跨場景的主要個人智慧模型，每位使用者原則上只有一個。它不必保存所有應用的原始資料，也不應把所有場景混成無差別摘要；它維護具來源、時間與範圍的個人智慧項目，並按任務提供相關部分。</p>
+<p>Primary Twin 是一個人跨場景的主要個人智慧模型，每位使用者原則上只有一個。它不必保存所有應用的原始資料，也不應把所有場景混成無差別摘要；它維護具來源、時間與範圍的個人智慧項目，並按任務提供相關部分。隨著模型持續成長，它也成為個人的 AI 身分層，讓 Answer、Run 與其他獲授權應用能夠理解同一個人的知識程度、思考偏好、目標與互動需求。</p>
 <h3>4.2 Scenario Twin：同一個人的場景專化</h3>
 <p>Scenario Twin 可對應特定品牌、職業、專業領域、專案、客戶關係或持續工作情境。它由 Primary Twin 中相關且獲授權的個人智慧投影，加上場景專屬知識、規則、目標、狀態與歷史組成。Scenario Twin 不是另一個完整個人，也不應複製整份 Primary Twin。</p>
 <div class="formula">ScenarioTwin<sub>u,s</sub>(t) = View(PrimaryTwin<sub>u</sub>, AuthorizedScope<sub>s</sub>) ⊕ ScenarioData<sub>s</sub></div>
 <p>符號 ⊕ 表示受規則管理的場景組合，而非將資料無條件合併。預設情況下，場景內的新觀察只屬於該場景；只有經使用者確認，才可提升為全域個人智慧。對權威記憶而言，Scenario 應優先使用可追溯引用與動態授權視圖，而不是建立另一份需要持續同步的副本。若執行時必須物化資料，該資料應被視為有來源版本與期限的衍生投影，而非新的權威記錄。</p>
-<h3>4.3 Fusion：多個 Twin 在指定任務中的授權組合</h3>
-<p><strong>Fusion</strong> 是由兩個或更多獨立 Twin 在某個明確目的下形成的任務型智慧組合視圖。參與者可以是不同個人的 Twin，也可以是不同場景的 Twin；系統只可納入每個參與者分別授權、且與共同任務相關的智慧。Fusion 管理的是「哪些 Twin 以哪些授權範圍共同參與這項任務」，而不是把多個人的身份或全部記憶合成一個新的永久 Twin。</p>
-<p>Fusion 可為單次任務臨時建立，也可以儲存為可重複使用的組合設定。可保存的設定僅包括參與 Twin、授權範圍、任務目的、角色、策略偏好、政策版本、期限與成員狀態；不應另存一份融合後的完整智慧作為新的權威資料層。任務執行時可能需要短期上下文或快取，但它們是受期限、存取與刪除政策約束的衍生資料，不是獨立的永久 Twin。</p>
-<p>參與者退出或撤回授權時，系統應停止未來交付並重新計算 Fusion View；如有必要，亦應使相關快取或衍生資料失效。不能承諾追回已被參與者閱讀、模型處理或已包含於既有輸出的資訊，因此下游保留、刪除與輸出再利用規則必須預先定義。</p>
+<h3>4.3 Fusion：多個 Twin 的授權執行時組合</h3>
+<p><strong>Fusion</strong> 是在某項明確任務需要兩個或更多獨立 Twin 提供智慧時，依各方授權形成的任務型組合。參與者可以是不同個人的 Twin，也可以是不同 Scenario Twin；只有經每位參與者分別透過 PBIP 授權，且與任務相關的智慧才能進入共同脈絡。Fusion 不合併身份、不建立新的永久 Twin，也不形成另一個權威記憶層。</p>
+<p>因此，Fusion 是任務執行時的組合機制，不是一個需要使用者長期管理的獨立物件。系統可以保留可稽核的任務事件紀錄，包括參與 Twin、來源版本識別、目的、範圍、政策判定與有效期限，但不應保存一套可重複管理、並複製個人智慧的 Fusion 組態。執行時可能需要短期上下文或快取；這些內容仍屬受存取、期限及刪除規則約束的衍生資料。</p>
+<p>每次 Fusion 任務完成後，系統應在各參與者授權允許的範圍內，自動建立獨立的 JSON 任務紀錄，並依使用者設定保存，以供日後匯出或在完成驗證後匯入指定 Twin。訪談對話亦可依相同方式保存為獨立的 JSON 對話紀錄。此類紀錄須保留來源與版本關聯；它們不會形成新的 Twin，也不代表取得重複使用其他參與者私人資訊的權利。若參與者退出或撤回授權，系統必須停止後續交付，並在必要時使受控快取或衍生資料失效；對已被閱讀、處理或納入既有輸出的資訊，則不能保證完全召回。</p>
 <h3>4.4 三種結構責任不可混淆</h3>
 <div class="table-wrap"><table><thead><tr><th>概念</th><th>管理的問題</th><th>資料與生命週期原則</th></tr></thead><tbody>
-<tr><td>Primary Twin</td><td>一個人的全域個人智慧是什麼？</td><td>單一權威個人模型；由使用者治理與修正</td></tr>
-<tr><td>Scenario Twin</td><td>同一個人在特定情境中如何專化？</td><td>授權引用全域智慧，加上場景專屬資料；避免複製權威記憶</td></tr>
-<tr><td>Fusion</td><td>多個 Twin 如何為指定任務共同提供智慧？</td><td>任務型組合視圖；保存設定而非永久融合記憶</td></tr>
-<tr><td>PBIP</td><td>哪些智慧可以交付給誰、為何種目的與多久？</td><td>逐次執行的授權與最小必要交付控制</td></tr>
+<tr><td>Primary Twin</td><td>一個人的全域個人智慧與 AI 身分是什麼？</td><td>由本人治理、可版本化的單一權威個人模型</td></tr>
+<tr><td>Scenario Twin</td><td>同一人的智慧如何在特定情境中專化？</td><td>引用獲授權的全域智慧並加入場景資料，不重複建立權威記憶</td></tr>
+<tr><td>Fusion</td><td>多個 Twin 如何為當前任務提供智慧？</td><td>執行時任務組合；保留來源與事件紀錄，不建立永久 Fusion 管理層或融合記憶</td></tr>
+<tr><td>PBIP</td><td>哪些智慧可以交付給誰、用於何種目的及多久？</td><td>每次請求均進行授權判定與最小必要投影</td></tr>
 </tbody></table></div>
 <h3>4.5 組織情境的特別處理</h3>
 <p>組織可建立自己的組織模型，用以保存組織目標、流程、制度、知識及決策歷史。成員的 Primary Twin 仍由個人持有；組織只能接收成員明確授權提供的特定資訊或投影，不得因雇傭、團隊成員身份或參與某個 Fusion 就推定可合併私人 Twin。組織模型與個人 Twin 的權利主體、保存責任及退出後處理必須分開。</p>
 </section>
 <section id="learning">
 <h2>學習架構：從明確表達到經授權的日常經驗</h2>
-<p>個人智慧不能只靠單一資料來源建立。訪談適合理解個人理由與隱性知識；文件適合提供可回查的事實與成果；經授權的連接資料可提供自然形成的工作與互動脈絡；持續反饋則用於檢查模型是否仍符合使用者現況。不同來源的讀取權、學習權、保存權與下游分享權必須分別管理。</p>
+<p>個人智慧不能只靠單一資料來源建立。訪談適合理解個人理由與隱性知識；文件適合提供可回查的事實與成果；經授權的連接資料可提供自然形成的工作與互動脈絡；持續反饋則用於檢查模型是否仍符合使用者現況。因此，本文主張將被動證據與主動理解結合：當行為背後的理由、取捨或適用情境尚不清楚時，系統應適時向使用者取得說明。不同來源的讀取權、學習權、保存權與下游分享權必須分別管理。</p>
 <div class="grid2">
-<div class="card"><h3>Interview · 訪談</h3><p>以具體案例、決策回顧與追問理解個人如何思考、為何選擇及重視什麼。訪談所得仍須區分探索性想法、暫時狀態與已確認的長期立場。</p></div>
+<div class="card"><h3>Proactive Interview · 主動訪談</h3><p>從已授權的脈絡中發現重要理解缺口或重複模式，再以選擇性、案例式問題釐清理由、假設與優先事項。回答應先作為候選證據，待來源、狀態與適用範圍釐清後再整合。</p></div>
 <div class="card"><h3>Knowledge Import · 知識匯入</h3><p>從履歷、作品、報告、筆記與文件提取可追溯資訊。文件出現某項知識，不代表使用者本人已掌握該知識或認同其中主張。</p></div>
 <div class="card"><h3>Connected Sources · 授權連接</h3><p>從使用者選擇的資料來源取得指定帳戶、資料夾、文件、對話、日曆、專案或時間範圍。可存取不等於可學習，更不等於可轉交給其他應用。</p></div>
 <div class="card"><h3>Experience Feedback · 經驗反饋</h3><p>從使用者修正、確認、任務回顧與明確反饋產生候選更新。單次行為可能只是情境要求；高影響的價值觀、目標或性格推論應保持謹慎並由使用者確認。</p></div>
@@ -351,16 +363,19 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>郵件、聊天與會議內容須保留作者與參與者歸屬。使用者擁有某份資料的存取權，不代表其中所有第三方資訊都可被永久建模或共享。</p>
 <h3>5.2 訪談應以情境與案例為核心</h3>
 <p>與其詢問「你的決策風格是什麼」，系統更應請使用者回顧一個具體決策：當時有哪些選項、考慮哪些因素、放棄了什麼、結果如何，以及今天是否仍會作出同樣選擇。這種方法能保留推理脈絡，但不能因此把單一案例概括為永久特徵。</p>
-<h3>5.3 來源與認知狀態必須分開</h3>
+<h3>5.3 主動訪談應適時、間接且由使用者掌控</h3>
+<p>當進一步理解可能實質改善 Twin 的個人模型時，系統才應主動提出問題。例如，使用者反覆作出某類決策、出現值得釐清的取捨、目標發生重要變化，或任務結果與先前假設不一致時。提問應從具體事件或情境出發，避免反覆使用一般化的人格問卷；系統可以詢問當時為何偏好某個選項、最重要的限制是什麼，或在條件改變後是否仍會採用相同判斷。</p>
+<p>主動訪談應保持選擇性與適度性。使用者必須能延後回答、略過問題、更正問題前提、暫停訪談或調整提問頻率；沉默不得被視為同意。系統應區分使用者直接說明與模型自行提出的假設，保留回答的原始情境，並避免將單次回答直接升格為永久性格或價值觀。這項機制的目標，是讓平時不易被觀察的思考理由更容易被理解，同時讓使用者掌握解釋自己的時機與方式。</p>
+<h3>5.4 來源與認知狀態必須分開</h3>
 <p>來源描述資訊從何而來，例如 Interview、Drive、Mail 或 Run；認知狀態描述系統以何種方式知道，例如 User-stated、Observed、Externally verified 或 Inferred。兩者是不同軸線：一項記憶可以源自訪談且屬使用者自述，也可以源自公開文件且經獨立核實。它們均不應被壓成單一「可信度」標籤。</p>
 </section>
 <section id="lifecycle">
 <h2>個人智慧生命週期</h2>
 <p>本文提出一個可回溯的循環，將資料擷取、語義解讀、證據檢查、記憶整合、場景專化、目的限定交付及後續修正連在一起。這是系統設計提案，不宣稱為唯一或普遍適用的認知流程。</p>
-<div class="diagram"><div class="diagram-title">Figure 2 · Contact Twin Intelligence Lifecycle</div><div class="flow"><div class="node"><b>1 · Capture</b><small>訪談、文件、授權來源</small></div><div class="node"><b>2 · Interpret</b><small>辨識主張、人物、時間與情境</small></div><div class="node"><b>3 · Validate</b><small>來源、證據、不確定性與衝突</small></div><div class="node"><b>4 · Integrate</b><small>版本化記憶與關係</small></div></div><div style="height:12px"></div><div class="flow"><div class="node"><b>5 · Specialize</b><small>Primary / Scenario 視圖</small></div><div class="node"><b>6 · Compose / Serve</b><small>Fusion 與目的限定交付</small></div><div class="node"><b>7 · Reflect</b><small>結果、修正與新證據</small></div><div class="node"><b>8 · Evolve</b><small>更新、降級、到期或刪除</small></div></div><p class="figure-caption">圖 2. Fusion 是由授權投影形成的任務組合，不是建立永久融合記憶的步驟。</p></div>
-<h3>6.1 Capture 與 Interpret</h3><p>系統記錄原始來源及必要引用，識別主張、事件、偏好、目標、人物與場景。對話或文件中的發言者、作者與被描述對象應可區分。解讀結果先成為候選記憶，不立即成為穩定個人特徵。</p>
-<h3>6.2 Validate 與 Integrate</h3><p>每項重要記憶保留證據、認知狀態、信心、不確定性及可能反證。整合過程包括去重、實體關聯、矛盾處理、版本化與時間有效性。新資訊可以取代舊資訊，但不應抹除仍具解釋價值的歷史脈絡；若涉及敏感或要求刪除的資料，則依適用政策處理。</p>
-<h3>6.3 Specialize 與 Compose</h3><p>Primary Twin 提供全域基礎，Scenario Twin 只取得授權且相關的部分，並加入場景資料。當任務需要多個 Twin 時，Fusion 透過 PBIP 取得參與者個別授權的投影，產生任務限定視圖。兩種操作都不改變原始 Twin 的權威資料歸屬。</p>
+<div class="diagram"><div class="diagram-title">Figure 2 · Contact Twin Intelligence Lifecycle</div><div class="flow"><div class="node"><b>1 · Capture</b><small>主動訪談、匯入、授權來源</small></div><div class="node"><b>2 · Interpret</b><small>辨識主張、人物、時間與情境</small></div><div class="node"><b>3 · Validate</b><small>來源、證據、不確定性與衝突</small></div><div class="node"><b>4 · Integrate</b><small>版本化記憶與 Twin 快照</small></div></div><div style="height:12px"></div><div class="flow"><div class="node"><b>5 · Specialize</b><small>Primary / Scenario 視圖</small></div><div class="node"><b>6 · Compose / Serve</b><small>執行時 Fusion 與目的限定交付</small></div><div class="node"><b>7 · Reflect</b><small>結果、修正與新證據</small></div><div class="node"><b>8 · Evolve</b><small>更新、降級、到期或刪除</small></div></div><p class="figure-caption">圖 2. Fusion 是任務執行時的組合；Twin 歷史版本與備份快照則由獨立的版本機制維護。</p></div>
+<h3>6.1 Capture、Elicit 與 Interpret</h3><p>系統記錄原始來源及必要引用，識別主張、事件、偏好、目標、人物與場景。當已授權證據仍無法釐清使用者的思考理由或意圖時，系統也可主動進行具情境脈絡的訪談。對話或文件中的發言者、作者與被描述對象應可區分。解讀結果先成為候選記憶，不立即成為穩定個人特徵。</p>
+<h3>6.2 Validate、Integrate 與 Version</h3><p>每項重要記憶保留證據、認知狀態、信心、不確定性及可能反證。整合過程包括去重、實體關聯、矛盾處理、版本化與時間有效性。系統可定期或在重要更新後建立快照，以保留可復原的 Twin 歷史狀態；恢復舊版本時應建立可追溯的新版本，不得默默抹除中間的變更紀錄。若涉及敏感或要求刪除的資料，則依適用政策處理。</p>
+<h3>6.3 Specialize 與 Compose</h3><p>Primary Twin 提供全域基礎，Scenario Twin 只取得授權且相關的部分，並加入場景資料。當任務需要多個 Twin 時，Fusion 透過 PBIP 取得參與者個別授權的投影，產生暫時的任務限定視圖；事件紀錄保留來源關聯，但不建立永久融合 Twin。兩種操作都不改變原始 Twin 的權威資料歸屬。</p>
 <h3>6.4 Serve、Reflect 與 Evolve</h3><p>下游應用只取得任務所需的投影。Answer 的修正、Run 的任務成果與使用者明確反饋可以形成候選更新，但是否寫入 Primary Twin 或留在特定 Scenario，必須根據來源、時間、範圍與使用者確認決定。任務輸出不應自動變成使用者身份或信念。</p>
 </section>
 <section id="system">
@@ -379,19 +394,21 @@ tr:nth-child(even) td{background:#fafbfb}
 <path d="M450 340 V362" stroke="#00aac5" stroke-width="2"></path>
 <rect fill="#152b39" height="66" rx="10" width="750" x="75" y="362"></rect><text fill="#00cfee" font-size="12" font-weight="700" text-anchor="middle" x="450" y="388">PBIP · POLICY DECISION &amp; PROJECTION</text><text fill="#fff" font-size="11" text-anchor="middle" x="450" y="411">Purpose · Participant · Scope · Operation · Time · Consent · Minimum Necessary</text>
 <path d="M450 428 V451 M240 451 H660 M240 451 V469 M450 451 V469 M660 451 V469" fill="none" stroke="#00aac5" stroke-width="2"></path>
-<rect fill="#fff" height="48" rx="8" stroke="#b9dfe7" width="280" x="100" y="469"></rect><text fill="#1e3a48" font-size="12" font-weight="700" text-anchor="middle" x="240" y="489">Fusion Composer</text><text fill="#657783" font-size="10" text-anchor="middle" x="240" y="506">Task-scoped composition view</text>
-<rect fill="#fff" height="48" rx="8" stroke="#b9dfe7" width="370" x="415" y="469"></rect><text fill="#1e3a48" font-size="12" font-weight="700" text-anchor="middle" x="600" y="489">Authorized Applications</text><text fill="#657783" font-size="10" text-anchor="middle" x="600" y="506">Answer · Run · Other downstream applications</text>
+<rect fill="#fff" height="48" rx="8" stroke="#b9dfe7" width="280" x="100" y="469"></rect><text fill="#1e3a48" font-size="12" font-weight="700" text-anchor="middle" x="240" y="489">Fusion Runtime</text><text fill="#657783" font-size="10" text-anchor="middle" x="240" y="506">Task-scoped authorized composition</text>
+<rect fill="#fff" height="48" rx="8" stroke="#b9dfe7" width="370" x="415" y="469"></rect><text fill="#1e3a48" font-size="12" font-weight="700" text-anchor="middle" x="600" y="489">A.R.T. Applications</text><text fill="#657783" font-size="10" text-anchor="middle" x="600" y="506">Twin · Answer · Run · Authorized services</text>
 <path d="M240 517 V535 M600 517 V535 M240 535 H600" fill="none" stroke="#00aac5" stroke-width="1.5"></path><rect fill="#eaf8fb" height="24" rx="6" width="340" x="250" y="535"></rect><text fill="#00788e" font-size="10" font-weight="700" text-anchor="middle" x="420" y="552">AUDIT · REVOCATION · RETENTION · LIFECYCLE</text>
-</svg><p class="figure-caption">圖 3. PBIP 是智慧交付的控制點；Fusion Composer 僅組合通過政策判定的投影。稽核與生命週期服務橫跨整個資料流。</p></div>
+</svg><p class="figure-caption">圖 3. PBIP 控制個人智慧交付；Fusion 是執行時的組合步驟；A.R.T. 應用使用經授權的個人脈絡，而稽核、版本與生命週期服務橫跨整體架構。</p></div>
 <h3>7.1 核心元件</h3>
 <div class="table-wrap"><table><thead><tr><th>元件</th><th>責任</th><th>關鍵要求</th></tr></thead><tbody>
 <tr><td>Source Connectors</td><td>連接訪談、文件與授權來源</td><td>可辨識來源、作者、範圍與連接狀態</td></tr>
 <tr><td>Evidence &amp; Provenance Store</td><td>保存記憶與來源證據關聯</td><td>不可將推論偽裝成自述或外部事實</td></tr>
 <tr><td>Personal Intelligence Model</td><td>組織四大領域與橫向資訊</td><td>支援多重標記、衝突與版本</td></tr>
-<tr><td>Twin Manager</td><td>管理 Primary、Scenario 與 Twin 授權關係</td><td>保留權威來源，不因專化建立重複主檔</td></tr>
+<tr><td>Twin Manager</td><td>維護 Primary、Scenario 關係與授權邊界</td><td>保留單一權威個人模型及情境專化</td></tr>
+<tr><td>Twin Version &amp; Portability Service</td><td>建立定期或事件觸發快照，驗證 JSON 匯入與匯出</td><td>保留版本脈絡、資料結構版本、來源及復原能力，避免默默覆寫</td></tr>
 <tr><td>Policy Decision / PBIP</td><td>判斷並產生目的限定投影</td><td>拒絕未定目的、過期授權或超出範圍的請求</td></tr>
-<tr><td>Fusion Composer</td><td>組合多個獲授權的 Twin 投影</td><td>保留參與者來源、獨立權限與退出狀態</td></tr>
-<tr><td>Audit &amp; Lifecycle Service</td><td>記錄存取、更新、撤權、刪除與匯出</td><td>可追溯、可檢查與可執行資料生命週期政策</td></tr>
+<tr><td>Fusion Runtime</td><td>為指定任務組合多個獲授權的 Twin 投影</td><td>組合僅限任務期間；保留來源與事件紀錄，不建立永久 Fusion 記憶層</td></tr>
+<tr><td>A.R.T. Application Layer</td><td>協調 Twin、Answer 與 Run 的責任分工</td><td>區分個人理解、分析驗證與經授權的任務執行</td></tr>
+<tr><td>Audit &amp; Lifecycle Service</td><td>記錄存取、更新、撤權、刪除、快照與匯出事件</td><td>可追溯、可檢查與可執行資料生命週期政策</td></tr>
 </tbody></table></div>
 <h3>7.2 PBIP：Purpose-Bound Intelligence Projection</h3>
 <p>PBIP 是本文提出的個人智慧交付架構與操作契約。它將個人智慧模型與下游應用之間的交付表示為一項受政策約束的投影，而不是讓應用直接讀取完整 Twin。每次投影都應指定請求應用、任務目的、資料主體、目標場景、允許操作、資料範圍、有效期間及同意狀態。</p>
@@ -402,23 +419,28 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>撤權可以停止未來讀取與新的投影請求，並要求下游依約使快取、索引及衍生資料失效或刪除；但撤權不能保證追回已被人閱讀、已被模型處理或已進入既有輸出的資訊。因此系統不得把「可撤回」描述成對已揭露內容的物理召回。投影應有期限、接收方義務、資料保留政策與可稽核的撤權事件；對不能刪除的法定或安全稽核記錄，應盡可能只保留必要的最小中繼資料。</p>
 <h3>7.4 不綁定模型，並維持人可理解性</h3>
 <p>個人智慧的資料結構、來源追溯與治理政策應與單一模型供應商分離。模型可以解讀投影，但不能因此成為個人智慧的唯一所有者。使用者應能以自然語言檢視與修正重要記憶，系統也應保留機器可處理的結構化中繼資料。</p>
+<h3>7.5 Twin 歷史版本與 JSON 可攜性</h3>
+<p>Primary Twin 與 Scenario Twin 應保留可檢視的歷史版本，讓使用者了解重要變更並恢復先前狀態。系統可以定期、在重要更新後，或依使用者要求建立快照。使用者應能將目前狀態或任一保留中的歷史快照，分別匯出為對應版本的 JSON 檔案。恢復舊狀態時，應以該快照為基礎建立新的當前版本，並保留可追溯的版本關係，而非默默刪除中間的歷史紀錄。快照頻率、保存期限及刪除方式仍須接受使用者設定與適用治理要求的約束。</p>
+<p>Twin 層級的 JSON 匯出與匯入，提供結構化的資料可攜方式。使用者可匯出 Primary Twin 或 Scenario Twin，也可選擇任一保留中的歷史版本；JSON 亦可匯入使用者指定的任何 Primary 或 Scenario Twin。匯出內容在獲得授權的範圍內，應保留語義領域、記憶內容、來源、作者、證據引用、認知狀態、時間有效性、適用範圍、關係及版本中繼資料。匯入時應檢查資料結構與相容性、保留原始來源、辨識衝突，並將新內容列為可檢視的候選資訊；除非使用者明確選擇版本恢復，否則不得直接取代現有記憶。匯入亦不得帶入連接帳戶憑證，或繞過第三方資訊與場景範圍限制。Fusion 任務紀錄可另行匯出，但匯入指定 Twin 時仍須經過相同的驗證與檢視流程。</p>
 </section>
 <section id="products">
-<h2>應用邊界：理解、分析與執行的分工</h2>
-<p>本節以 Contact 的應用作為架構示例，而不是產品規格或商業定位宣傳。不同應用可以使用同一個 Twin 基礎，但其任務、工具權限與責任必須分開。</p>
+<h2>A.R.T. 架構：長期理解、分析與任務執行</h2>
+<p>本節提出 Contact 的 A.R.T. 架構——<em>Answer、Run 與 Twin</em>——作為長期 AI 協作的責任分工。三項功能共享經授權的個人智慧基礎，同時維持不同的任務目的、權限與決策邊界。這是應用層的架構提案，不代表僅憑此架構便能實現通用人工智慧。</p>
 <div class="grid2">
-<div class="card"><h3>Twin</h3><p>建立、整理、檢視與修正個人智慧；提出候選理解，保留來源及不確定性。Twin 不應因保存個人智慧而自動取得外部行動權。</p></div>
-<div class="card"><h3>Answer</h3><p>處理需要分析、比較、證據檢查或綜合判斷的請求。可使用獲授權的 Twin 投影，但不因此取得持續任務或外部執行權。</p></div>
-<div class="card"><h3>Run</h3><p>處理已授權的任務計畫、工具調用、排程、監控與成果交付。任務結果可成為 Twin 的候選學習訊號，但不應自動改寫使用者的全域身份或價值觀。</p></div>
-<div class="card"><h3>Context &amp; Engine</h3><p>Context 管理記憶、關係及任務脈絡；Engine 負責模型路由、推理、驗證與合成。它們是共享基礎服務，不是要求使用者理解的額外產品層。</p></div>
+<div class="card"><h3>Twin · 培養個人智慧理解</h3><p>Twin 維護個人的長期個人智慧與功能性 AI 身分，整理知識、經驗、思考、價值、目標與偏好；透過選擇性訪談主動理解隱性的思考理由；並向其他應用提供經授權且符合情境的個人脈絡。使用者始終可以檢視與更正 Twin，Twin 本身不因此取得外部行動權。</p></div>
+<div class="card"><h3>Answer · 分析與驗證</h3><p>Answer 處理需要深入分析、比較、證據查核與綜合判斷的問題。它可運用 Twin 的個人脈絡，調整術語、專業深度、假設與解釋方式。例如，特定領域的研究者可能偏好專業術語與技術細節，非專業使用者則可能需要更容易理解的說明；兩者仍須維持相同的證據要求。當任務需要更高程度的確信時，可進一步尋求真人專家審查。</p></div>
+<div class="card"><h3>Run · 推理、委派與執行</h3><p>Run 結合獲授權的 Twin 脈絡，以及允許使用的活動與任務訊號，推理使用者可能需要持續處理或定期執行的工作。系統先列出建議任務，說明推理原因與不確定性，讓使用者逐項確認、修改、延後或拒絕；只有在使用者核准，或已有明確預先授權的範圍內，才開始執行、排程與監控。</p></div>
+<div class="card"><h3>Context 與 Engine · 共享基礎設施</h3><p>Context 管理記憶、關係、版本引用與任務脈絡；Engine 負責模型路由、推理、驗證與合成。它們支援 A.R.T. 的運作，不形成要求使用者另外維護的身份層。</p></div>
 </div>
+<div class="formula">Twin → 經授權的個人脈絡 → Answer／Run<br>Answer 分析結果＋Run 任務成果＋使用者反饋 → Twin 候選更新</div>
+<p class="eq-note">Twin 提供個人理解；Answer 與 Run 執行不同的下游職責。兩者的結果可以形成後續學習訊號，但仍須經來源、範圍與確認規則，才能成為持久的個人智慧。</p>
 <h3>8.1 跨應用互動契約</h3>
 <div class="table-wrap"><table><thead><tr><th>使用者意圖</th><th>主要能力</th><th>不得默默發生的事</th></tr></thead><tbody>
-<tr><td>讓系統逐步理解我、整理我的經驗</td><td>訪談、匯入、檢視與更正個人智慧</td><td>未經授權執行外部任務</td></tr>
-<tr><td>取得分析、比較或可靠答案</td><td>推理、查證、綜合及必要時專家覆核</td><td>未經確認建立持續任務或操作外部帳戶</td></tr>
-<tr><td>委託系統持續完成一項工作</td><td>計畫、執行、排程、監控與交付</td><td>把任務指令視為無限制存取整份 Twin 的許可</td></tr>
+<tr><td>建立個人 AI 身分，讓系統長期理解自己</td><td>Twin 訪談、知識匯入、授權學習、版本歷史與更正</td><td>把觀察到的行為或 AI 推論當成已確認的個人信念</td></tr>
+<tr><td>取得高品質答案或分析</td><td>Answer 推理、證據查核、綜合判斷及可選的真人專家審查</td><td>將不確定性包裝成確定事實，或未經授權建立持續任務</td></tr>
+<tr><td>委託系統持續處理工作</td><td>Run 提出候選任務，取得確認後再執行及監控</td><td>在使用者確認前執行推論出的任務，或將單次指令視為無限制授權</td></tr>
 </tbody></table></div>
-<p>跨應用轉交可以攜帶原始請求與必要附件，但每個接收應用仍必須經過 PBIP 的目的與權限判定。共享理解不等於共享操作權；任務完成也不代表產生永久的個人記憶更新。</p>
+<p>三者形成持續循環：Twin 向 Answer 與 Run 提供經授權的個人脈絡；兩者的分析與任務成果，則可能揭示 Twin 值得進一步學習的內容。每個應用仍須通過 PBIP 的目的與權限判定。共享理解不代表共享操作權，任務完成也不會自動重新定義使用者的身份、價值觀或目標。</p>
 </section>
 <section id="governance">
 <h2>治理與信任：權限、來源及責任邊界</h2>
@@ -436,6 +458,10 @@ tr:nth-child(even) td{background:#fafbfb}
 <li><strong>可撤權與時間有效：</strong>撤權應阻止未來存取並觸發下游失效流程；過期資訊不得默認繼續有效。</li>
 <li><strong>跨場景與多方隔離：</strong>不同客戶、品牌、專案與參與者的資訊不能因同屬一個人或加入同一 Fusion 而自動共享。</li>
 </ol>
+<h3>人的自主判斷與主動訪談保障</h3>
+<p>使用者仍是個人目標、價值取捨與重大行動的決定者。Twin 可以指出矛盾、提出釐清問題及提供不同解讀，但不得默默取代使用者已表達的目標，或把模型推論轉化為具有約束力的偏好。主動訪談必須具有適當的學習目的，並讓使用者控制提問時機、頻率、暫停與回答方式；使用者也應能否定問題本身的前提，而不只是更正模型最後得出的結論。</p>
+<h3>版本、匯出與匯入的治理</h3>
+<p>歷史快照與 JSON 檔案可能包含敏感個人資料或第三方資訊。匯出必須遵守使用者授權範圍，並清楚呈現所包含的 Twin、版本與內容範圍。匯入時則須保留來源脈絡，並區分完整狀態恢復與新增候選記憶。資料結構驗證、衝突檢查及第三方資訊篩選均不可省略；持有匯出檔案本身，不代表取得處理或分享其中所有資訊的權利。</p>
 <h3>9.3 Fusion 的多方授權</h3>
 <p>Fusion 的建立者不能替其他參與者授權其私人智慧。每個 Twin 所屬者必須對提供的範圍、任務目的、接收角色與有效期間作出適當同意。若某一來源包含第三方資料，Twin 所屬者的同意亦不必然足以授權所有第三方資訊；系統應依資料性質、關係與適用法律採取排除、遮蔽、摘要或額外授權措施。</p>
 <h3>9.4 組織模型與個人 Twin</h3>
@@ -448,14 +474,18 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>個人智慧不能只以記憶數量、檢索命中率、對話次數或使用時間衡量。評估必須同時回答：模型是否準確理解個人、資料能否追溯、不同場景是否隔離、授權能否執行，以及下游任務效益是否足以抵銷新增風險。</p>
 <div class="table-wrap"><table><thead><tr><th>評估面向</th><th>核心指標</th><th>可能方法</th></tr></thead><tbody>
 <tr><td>Personal Understanding</td><td>已確認資訊準確率、錯誤歸因率</td><td>使用者審核的事實與案例測試</td></tr>
+<tr><td>Active Elicitation</td><td>思考理由擷取率、釐清準確度、打擾程度、略過與暫停比例</td><td>比較主動案例訪談、被動觀察與使用者主動輸入</td></tr>
+<tr><td>Identity-informed Adaptation</td><td>專業深度、術語、假設及說明方式的適切性</td><td>以使用者確認的專業背景與偏好測試專家及一般使用者任務</td></tr>
 <tr><td>Mirroring quality</td><td>表徵忠實度、證據涵蓋率、時間與情境準確性、不確定性校準、回應使用者更正的能力</td><td>跨時間與情境，比較模型表徵與經使用者確認的個人描述</td></tr>
 <tr><td>Evidence Fidelity</td><td>來源可追溯率、證據支持率、推論標示正確率</td><td>抽樣檢查重要記憶與原始依據</td></tr>
 <tr><td>Temporal Consistency</td><td>過期記憶率、更新準確度、矛盾處理率</td><td>縱向時間案例與版本比較</td></tr>
 <tr><td>Scenario Integrity</td><td>跨場景洩漏率、場景規則衝突率</td><td>以不同客戶、品牌及專案進行隔離測試</td></tr>
 <tr><td>Fusion Integrity</td><td>未授權納入率、參與者撤權成功率、來源保留率</td><td>多參與者任務測試與權限攻防測試</td></tr>
+<tr><td>Version &amp; Portability Integrity</td><td>快照復原準確度、JSON 往返完整度、來源保留率、衝突辨識率</td><td>跨 Twin 版本的恢復、匯出、匯入與資料結構遷移測試</td></tr>
 <tr><td>PBIP Effectiveness</td><td>超額交付率、任務必要資訊覆蓋率、政策拒絕正確率</td><td>比較任務所需資訊與實際投影</td></tr>
 <tr><td>Context Utility</td><td>相關脈絡命中率、無關資料注入率</td><td>由使用者與領域專家評估</td></tr>
 <tr><td>Downstream Outcomes</td><td>答案品質、任務完成率、返工與耗時</td><td>比較不同個人脈絡條件</td></tr>
+<tr><td>A.R.T. Coordination &amp; Execution Safety</td><td>任務建議準確率、確認理解度、未預期執行率、交接錯誤</td><td>縱向測試 Twin 到 Answer 與 Twin 到 Run 的工作流程</td></tr>
 <tr><td>User Agency &amp; Trust</td><td>授權理解度、修正成功率、撤權理解度與信任評分</td><td>可用性測試、訪談與情境實驗</td></tr>
 </tbody></table></div>
 <h3>10.1 建議的實證研究設計</h3>
@@ -473,23 +503,26 @@ tr:nth-child(even) td{background:#fafbfb}
 <p>以下命題為待實驗驗證的假設，不是本文已證明的結論。</p>
 <div class="grid2">
 <div class="card"><p class="hypothesis-id"><strong>H1</strong> · CONTEXTUAL UTILITY</p><h3>具來源脈絡的個人智慧提高相關性</h3><p>與無個人脈絡或靜態摘要相比，具來源與時間資訊的個人智慧預期能提升特定任務的相關性。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H2</strong> · SCENARIO SPECIALIZATION</p><h3>場景專化兼顧全域一致與隔離</h3><p>Primary 與 Scenario 的分層結構預期比單一全域摘要更能維持跨場景一致性，同時降低資料混用。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H3</strong> · PROVENANCE</p><h3>來源與認知狀態降低錯誤歸因</h3><p>為記憶保存來源、作者、證據及認知狀態，預期可降低將他人觀點或模型推論誤認為使用者自述的比例。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H4</strong> · PBIP</p><h3>目的限定投影降低超額交付</h3><p>以任務、範圍、時間與授權共同判定交付，預期比整份個人檔案共享更能降低無關資訊揭露。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H5</strong> · USER AGENCY</p><h3>可檢視與更正機制改善控制感</h3><p>讓使用者理解資料來源、推論狀態與授權用途，預期能提高更正成功率及對系統控制能力的理解。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H6</strong> · FUSION INTEGRITY</p><h3>非破壞式 Fusion 維持參與者邊界</h3><p>保存授權組合設定而非融合後永久記憶，預期可降低退出、撤權及成員變更時的資料歸屬與同步問題。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H7</strong> · LONGITUDINAL LEARNING</p><h3>可修正更新優於靜態 Persona</h3><p>具有時間有效性、來源追蹤及使用者修正的模型，預期更能反映使用者目標、角色與偏好的變化。</p></div>
-<div class="card"><p class="hypothesis-id"><strong>H8</strong> · DOWNSTREAM ROLE SEPARATION</p><h3>分離理解、分析與執行降低意圖混淆</h3><p>在共享授權脈絡的前提下，明確區分個人智慧維護、分析驗證與任務執行，預期可降低意圖路由錯誤與未預期操作。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H2</strong> · ACTIVE ELICITATION</p><h3>主動訪談改善思考模式的表徵</h3><p>選擇性、以案例為基礎的提問，預期能取得單靠被動觀察難以確認的理由與取捨，同時將使用者打擾程度控制在可接受範圍。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H3</strong> · SCENARIO SPECIALIZATION</p><h3>場景專化兼顧全域一致與隔離</h3><p>Primary 與 Scenario 的分層結構預期比單一全域摘要更能維持跨場景一致性，同時降低資料混用。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H4</strong> · PROVENANCE</p><h3>來源與認知狀態降低錯誤歸因</h3><p>為記憶保存來源、作者、證據及認知狀態，預期可降低將他人觀點或模型推論誤認為使用者自述的比例。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H5</strong> · PBIP</p><h3>目的限定投影降低超額交付</h3><p>以任務、範圍、時間與授權共同判定交付，預期比整份個人檔案共享更能降低無關資訊揭露。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H6</strong> · HUMAN AGENCY</p><h3>人的判斷主權提升個人目標的一致性</h3><p>讓使用者能檢視、更正、排列優先事項並推翻模型解讀，預期可改善自主性，降低系統依據推論偏好進行不當最佳化的風險。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H7</strong> · FUSION INTEGRITY</p><h3>執行時 Fusion 維持參與者邊界</h3><p>透過獨立授權與來源紀錄進行任務型組合，預期比永久融合記憶更能降低資料歸屬、同步與撤權問題。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H8</strong> · VERSION AND PORTABILITY</p><h3>版本快照與結構化交換改善復原能力</h3><p>可復原的 Twin 歷史版本與經資料結構驗證的 JSON 交換，預期能提升資料延續與恢復能力，並在適當隱私控制下保留來源脈絡。</p></div>
+<div class="card"><p class="hypothesis-id"><strong>H9</strong> · A.R.T. ROLE SEPARATION</p><h3>分離理解、分析與執行可降低意圖混淆</h3><p>在共享經授權的 AI 身分脈絡下，區分 Twin、Answer 與 Run 的責任，預期能改善回答個人化程度，並減少未經核准或路由錯誤的操作。</p></div>
 </div>
 </section>
 <section id="roadmap">
 <h2>後續研究議程</h2>
 <p>本文不提出十年產品路線圖。未來工作應由可檢驗問題與已知風險驅動，並依證據逐步擴展。</p>
 <h3>12.1 個人智慧表示的有效性</h3><p>需要研究四個語義領域是否足夠穩定、是否容易被使用者理解，以及在不同文化、職業與生活情境中是否需要調整子類別或表示方式。同時應評估智慧映照的品質，包括表徵忠實度、證據可追溯性、時間準確性、情境適切性、不確定性校準，以及對使用者更正的回應能力。各項面向仍須建立明確的操作定義並接受實證檢驗。</p>
-<h3>12.2 長期學習與記憶更新</h3><p>需要比較訪談、文件、活動觀察與使用者反饋的證據品質，研究如何避免過度推論、記憶漂移、重複與錯誤更新，並評估使用者確認在不同記憶類型中的必要程度。</p>
-<h3>12.3 Scenario 隔離與多 Twin Fusion</h3><p>需要形式化場景邊界、衝突處理與授權傳遞，並比較動態視圖、短期快取與受控物化等實作策略。Fusion 尤其需要研究成員退出、撤權、資料刪除及衍生輸出的生命週期。</p>
-<h3>12.4 PBIP 與既有存取控制的互通</h3><p>需要把 PBIP 與 ABAC、用途限制、資料最小化、政策執行點及稽核框架進行具體映射，並測量授權判定的可靠性、延遲、可理解性與可驗證性。</p>
-<h3>12.5 使用者自主性與社會影響</h3><p>需研究使用者是否能理解 Twin 對自己的描述、是否能修正錯誤推論、如何處理第三方資料，以及長期依賴個人智慧系統可能造成的自主性、偏見與權力集中問題。</p>
+<h3>12.2 主動訪談與長期學習</h3><p>需要比較主動訪談、文件、活動觀察與使用者反饋的證據品質，研究提問時機、間接式引導、訪談疲勞、誘導性問題、過度推論、記憶漂移，以及不同記憶類型所需的使用者確認程度。</p>
+<h3>12.3 Twin 身分、歷史版本與可攜性</h3><p>需要驗證可攜式 AI 身分能否在不同應用間提供有效脈絡，同時避免混淆角色或揭露不必要資訊。快照頻率、恢復語義、JSON 資料結構演進、來源保留、衝突處理及多方任務紀錄的安全交換，都需要實作與互通性研究。</p>
+<h3>12.4 A.R.T. 協作與人的確認權</h3><p>後續研究應檢驗 Twin 脈絡如何影響 Answer 品質，以及 Run 如何在不超越使用者意圖的情況下推理可能需要的持續任務。評估應包含任務建議準確率、使用者確認負擔、執行安全、使用者推翻建議的能力，以及任務結果回饋 Twin 的更新流程。</p>
+<h3>12.5 Scenario 隔離與多 Twin Fusion</h3><p>需要形式化場景邊界、衝突處理與授權傳遞，並比較動態視圖、短期快取與受控物化等實作策略。Fusion 尤其需要研究成員退出、撤權、資料刪除及衍生輸出的生命週期。</p>
+<h3>12.6 PBIP 與既有存取控制的互通</h3><p>需要把 PBIP 與 ABAC、用途限制、資料最小化、政策執行點及稽核框架進行具體映射，並測量授權判定的可靠性、延遲、可理解性與可驗證性。</p>
+<h3>12.7 使用者自主性與社會影響</h3><p>需研究使用者是否能理解 Twin 對自己的描述、是否能修正錯誤推論、如何處理第三方資料，以及長期依賴個人智慧系統可能造成的自主性、偏見與權力集中問題。</p>
 </section>
 <section id="limits">
 <h2>限制、風險與尚待回答的問題</h2>
@@ -502,15 +535,22 @@ tr:nth-child(even) td{background:#fafbfb}
 <li><strong>Fusion 撤權限制：</strong>系統可停止未來存取並處置受控副本，但不能保證召回已被閱讀、處理或包含於既有輸出的資訊。</li>
 <li><strong>PBIP 的新穎性尚未確立：</strong>其組成原則與既有用途限制、最小化及 ABAC 有交集；必須透過更完整比較與實作測試，才能判斷是否具有實質增量。</li>
 <li><strong>法律與倫理適用性：</strong>個人智慧、第三方資料與組織使用情境可能涉及不同司法管轄區的資料保護與勞動規範；本文不是法律意見。</li>
+<li><strong>主動訪談可能造成負擔或偏差：</strong>時機不當或帶有誘導性的問題可能打斷使用者、影響回答，或強化錯誤解讀；提問頻率、措辭與使用者控制權仍須評估。</li>
+<li><strong>AI 身分是功能性模型，不代表數位人格：</strong>它不能證明法定身分，也無法複製完整個人；跨應用使用亦會增加隱私與錯誤歸因風險。</li>
+<li><strong>人的價值不能化約為單一獎勵訊號：</strong>目標與偏好可能衝突或變動；若把推論出的偏好當成固定最佳化目標，可能削弱使用者自主性。</li>
+<li><strong>快照與 JSON 可攜性帶來安全責任：</strong>匯出檔案可能遭複製或外洩，資料結構轉換也可能遺失脈絡或來源，必須透過驗證機制處理。</li>
+<li><strong>A.R.T. 是架構提案，不是 AGI 主張：</strong>其價值及在 Contact 設計之外的適用性，仍需透過比較研究與實作確認。</li>
 <li><strong>本文尚未提供實證結果：</strong>所有命題均待實作、使用者研究、安全測試及可重現評估支持。</li>
 </ol>
 </section>
 <section id="conclusion">
-<h2>結論：建立可維護、可專化、可組合且受治理的個人智慧</h2>
-<p class="lead">個人化 AI 的長期價值不只在於記得更多，而在於能夠正確區分資訊來源、時間與情境，並尊重每位資料主體對自身智慧的控制權。</p>
-<p>本文提出 Contact Twin Personal Intelligence Framework，將個人智慧表示為具來源、證據、時間與範圍資訊，並由使用者持續治理的模型。四個基礎領域提供穩定的語義組織方式；Primary Twin 維護一個人的全域理解；Scenario Twin 在明確範圍內進行場景專化。</p>
-<p>Fusion 則解決不同問題：它在指定任務中組合多個 Twin 各自授權的智慧，但不合併永久身份、不建立融合後的權威記憶層。可重用的 Fusion 應保存組合設定，而非複製完整個人智慧。PBIP 負責判定哪些智慧可以交付給 Fusion 或其他下游應用，並將目的、主體、範圍、時間與授權納入交付契約。</p>
-<p>這些架構決策並不取代既有記憶、使用者建模、隱私或存取控制研究。它們形成一組需要透過文獻比較、工程實作、治理測試與縱向研究加以檢驗的設計主張。Contact Twin 的可行性最終取決於它是否能在提升個人化效益的同時，維持來源可信度、使用者自主性、多方資料邊界與可執行的撤權機制。</p>
+<h2>結論：以人為根本判準的個人智慧架構</h2>
+<p class="lead">個人 AI 最終應服務於它所理解的人：這個人的生活經驗、知識、判斷、價值、目標，以及決定下一步應該做什麼的自主權。</p>
+<p>本文提出 Contact Twin Personal Intelligence Framework，將個人智慧建構為一份持續修正、以證據為基礎，並由本人治理的模型。四個語義領域組織個人智慧的選定面向；Primary Twin 提供全域基礎與可攜的 AI 身分層；Scenario Twin 則在明確情境內專化相關智慧。主動且以案例為基礎的訪談，讓系統能進一步理解單靠被動觀察難以確認的思考理由與意圖。</p>
+<p>本架構以人作為 AI 協助的根本判準。人的價值、目標與反饋提供評估結果的持續參照，而人的自主性不能被化約為單一機器學習獎勵訊號。Twin 可以建模個人的部分面向，並讓這些理解跨應用發揮作用，但無法複製意識、窮盡人的身份，也不能取代人的判斷。</p>
+<p>A.R.T. 將這個個人智慧基礎連結至兩項互補能力：Answer 負責分析與證據查核，必要時可尋求真人專家審查；Run 則把經授權的個人脈絡轉化為待確認的持續任務，並在使用者核准後執行。兩者的成果可以成為 Twin 的學習訊號，但仍須依來源、範圍與檢視規則處理。</p>
+<p>Fusion 對於需要多個 Twin 共同參與的任務仍有必要，但其定位是多方授權投影的執行時組合，不是永久融合 Twin，也不是需要使用者管理的獨立層。PBIP 負責治理智慧交付。Twin 本身則透過歷史版本、可復原快照與 JSON 匯入／匯出，維持資料延續及可攜性；匯入內容必須經過驗證與檢視，不能默默覆蓋權威記憶。</p>
+<p>本文並未主張所有 Agent 必然演化為 Twin，也未宣稱 A.R.T. 就等同於 AGI。本文提出的是一種讓 AI 從任務型協助走向長期、由使用者治理之協作的可能架構。其實際價值仍須透過比較性實作、縱向研究、安全測試，以及效益與風險並重的評估加以證明。</p>
 </section>
 <section id="references">
 <h2>參考文獻</h2>
@@ -531,7 +571,7 @@ tr:nth-child(even) td{background:#fafbfb}
 <li>Shah, A., South, T., Evans, T., Kirk, H. R., Pei, J., Trask, A., Weyl, E. G., &amp; Bakker, M. (2025, December 18). <em>Robust AI personalization controls: The Human Context Protocol</em>. Working paper. Stanford Digital Economy Lab. <a href="https://digitaleconomy.stanford.edu/publication/robust-ai-personalization-controls-the-human-context-protocol/" rel="noopener" target="_blank">出版紀錄</a>.</li><li>Stanford Digital Economy Lab. (2026, March 16). <em>The future of personal AI: Portable and persistent personal memory through a unified human context protocol</em>. Research report. <a href="https://digitaleconomy.stanford.edu/publication/the-future-of-personal-ai-portable-and-persistent-personal-memory-through-a-unified-human-context-protocol/" rel="noopener" target="_blank">出版紀錄</a>.</li></ol>
 </section>
 
-<div class="footer"><span>Contact Twin 研究論文 · Version 1.5</span><span>Conceptual proposal · Not an empirical validation／概念提案，非實證驗證</span></div>
+<div class="footer"><span>Contact Twin 研究論文 · Version 1.6</span><span>Conceptual proposal · Not an empirical validation／概念提案，非實證驗證</span></div>
 </div>
 </article></main>
 </div>
